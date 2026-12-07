@@ -1,0 +1,17 @@
+# Dependencies and generated output
+node_modules/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+
+# Never commit local credentials or Vercel project metadata
+.env
+.env.*
+!.env.example
+.vercel/
+
+# Local files
+.DS_Store
+*.log
